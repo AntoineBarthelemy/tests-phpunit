@@ -1,0 +1,19 @@
+{
+    "name": "bart0104/tests-phpunit",
+    "description": "Découverte des tests unitaires avec PHPUnit",
+    "type": "project",
+    "license": "FSFAP",
+    "autoload": {
+        "psr-4": {
+            "Bart0104\\TestsPhpunit\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Antoine Barthélémy",
+            "email": "antoinebarthelemy60@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
