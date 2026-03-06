@@ -5,9 +5,15 @@
     "license": "FSFAP",
     "autoload": {
         "psr-4": {
-            "Bart0104\\TestsPhpunit\\": "src/"
+            "": "src/"
         }
     },
+
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
     "authors": [
         {
             "name": "Antoine Barthélémy",
