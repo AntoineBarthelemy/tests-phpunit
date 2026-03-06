@@ -1,0 +1,18 @@
+grumphp:
+  fixer:
+    enabled: false
+    fix_by_default: false
+
+  tasks:
+    composer: ~
+
+    phpcsfixer:
+      config: '.php-cs-fixer.dist.php'
+
+    phpmd:
+      report_format: ansi
+      ruleset: ['ruleset.xml'] # use custom ruleset
+      triggered_by: [ 'php' ]
+
+    phpunit:
+      config_file: 'phpunit.xml'
