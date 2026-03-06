@@ -6,10 +6,8 @@ namespace Slug;
 
 class Slugger
 {
-
-    public function slugify(string $text) : string
+    public function slugify(string $text): string
     {
-        return "";
+        return $text;
     }
-
 }
